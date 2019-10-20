@@ -1,1 +1,1 @@
-Here's the link for the slides:https://www.slideshare.net/AdithyaMDevraj/stochastic-variance-reduced-primal-dual-algorithms-for-empirical-composition-optimization
+Here's the link for the slides: https://github.com/adidevraj/SVRPDA/blob/master/SVRPDA_slides.pdf
