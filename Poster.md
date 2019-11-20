@@ -1,1 +1,1 @@
-Here's the link to the poster: 
+Poster link: TBD
